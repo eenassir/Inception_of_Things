@@ -234,7 +234,7 @@ k3d cluster delete iot-cluster
 - VirtualBox
 - Vagrant
 - Docker
-- `kubectl`
+- kubectl
 - K3d
 - Internet access
 
